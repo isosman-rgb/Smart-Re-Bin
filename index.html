@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101713" />
+    <title>Smart Recycle Bin — Re:Bin</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="header">
+        <a href="#" class="brand"><i>♻</i>Re:Bin</a>
+        <nav class="nav">
+          <a href="#product">Product</a><a href="#dashboard">Dashboard</a
+          ><a href="#process">How it works</a>
+        </nav>
+        <a class="cta" href="#dashboard"
+          ><span>Live Demo</span
+          ><svg
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" /></svg
+        ></a>
+      </header>
+      <main>
+        <section class="hero" id="hero">
+          <div
+            class="scene"
+            id="scene"
+            aria-label="Interactive 360 degree concept model"
+          ></div>
+          <div class="fallback" id="fallback">
+            <b>♻</b><span>Loading 3D model…</span>
+          </div>
+          <div class="hero-label"><i></i>Smart Recycle Bin</div>
+          <div class="bottom-line">01 — PRODUCT VIEW / 360°</div>
+          <div class="controls">
+            <span>Drag to rotate</span
+            ><button id="spin" aria-label="Pause rotation">Ⅱ</button
+            ><button id="home" aria-label="Reset view">↻</button>
+          </div>
+        </section>
+        <section id="product">
+          <div class="intro">
+            <div>
+              <div class="eyebrow">Engineering design / 01</div>
+              <h1>Waste, sorted.</h1>
+            </div>
+            <p>Smart recycling. Automatic sorting. A cleaner future.</p>
+          </div>
+          <div class="features">
+            <article class="feature">
+              <div class="num">01 / DETECT</div>
+              <h3>Material recognition</h3>
+              <p>Identify recyclable waste.</p>
+            </article>
+            <article class="feature">
+              <div class="num">02 / SORT</div>
+              <h3>Automatic routing</h3>
+              <p>Separate paper, plastic and metal.</p>
+            </article>
+            <article class="feature">
+              <div class="num">03 / MONITOR</div>
+              <h3>Capacity tracking</h3>
+              <p>Monitor compartment fill levels.</p>
+            </article>
+          </div>
+        </section>
+        <section class="dash" id="dashboard">
+          <div class="head">
+            <div>
+              <div class="eyebrow">Interactive demo</div>
+              <h2>System dashboard</h2>
+            </div>
+            <button class="pill" id="reset">Reset ↻</button>
+          </div>
+          <div class="panel-grid">
+            <div class="panel">
+              <h3>Sorting activity</h3>
+              <div class="metrics">
+                <div class="metric">
+                  <strong id="count">0</strong><span>Items sorted</span>
+                </div>
+                <div class="metric">
+                  <strong id="avg">0%</strong><span>Average fill</span>
+                </div>
+              </div>
+              <div class="note">Select a material</div>
+              <div class="sort">
+                <button data-type="Paper">Paper</button
+                ><button data-type="Plastic">Plastic</button
+                ><button data-type="Metal">Metal</button>
+              </div>
+              <p class="log" id="log" role="status">Ready to sort.</p>
+            </div>
+            <div class="panel">
+              <h3>Compartment capacity</h3>
+              <div class="bins" id="bins"></div>
+            </div>
+          </div>
+          <p class="note">
+            Simulation mode · Not connected to physical hardware.
+          </p>
+        </section>
+        <section id="process" class="process">
+          <div>
+            <div class="eyebrow">Operation / 02</div>
+            <h2>Three simple steps.</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <b>01</b>
+              <div>
+                <h3>Drop</h3>
+                <p>Insert a waste item.</p>
+              </div>
+            </div>
+            <div class="step">
+              <b>02</b>
+              <div>
+                <h3>Detect</h3>
+                <p>Classify the material.</p>
+              </div>
+            </div>
+            <div class="step">
+              <b>03</b>
+              <div>
+                <h3>Sort</h3>
+                <p>Route to its compartment.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <a class="brand" href="#"><i>♻</i>Re:Bin</a
+        ><span>Engineering design project · Istanbul Okan University</span
+        ><a href="#">Back to top ↑</a>
+      </footer>
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
